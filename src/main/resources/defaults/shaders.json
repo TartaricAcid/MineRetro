@@ -1,0 +1,8 @@
+[
+  {"id":"scanlines","title":"CRT Scanlines","fragment":"shaders/scanlines.glsl"},
+  {"id":"curved_corners","title":"Curved Screen","fragment":"shaders/curved_corners.glsl"},
+  {"id":"dot_matrix","title":"Dot Matrix","fragment":"shaders/dot_matrix.glsl"},
+  {"id":"crt_phosphor","title":"CRT Phosphor","fragment":"shaders/crt_phosphor.glsl"},
+  {"id":"lcd_grid","title":"LCD Grid","fragment":"shaders/lcd_grid.glsl"},
+  {"id":"color_bleed","title":"Composite Color Bleed","fragment":"shaders/color_bleed.glsl"}
+]

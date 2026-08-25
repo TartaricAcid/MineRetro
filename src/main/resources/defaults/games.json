@@ -1,0 +1,61 @@
+[
+  {
+    "id": "default_nes",
+    "title": "Default NES Game",
+    "rom": "games/game.nes",
+    "cores": ["fceumm"],
+    "players": 2
+  },
+  {
+    "id": "battle_city",
+    "title": "Battle City",
+    "rom": "games/battle_city.nes",
+    "cores": ["fceumm"],
+    "players": 2
+  },
+  {
+    "id": "freedoom",
+    "title": "Freedoom: Phase 1",
+    "rom": "games/freedoom1.wad",
+    "cores": ["prboom"],
+    "players": 1
+  },
+  {
+    "id": "pokemon_emerald",
+    "title": "Pokemon Emerald Version",
+    "rom": "games/pokemon_emerald.gba",
+    "cores": ["mgba"],
+    "players": 1
+  },
+  {
+    "id": "coin_test",
+    "title": "Coin Test Arcade",
+    "rom": "games/coin_test.rom",
+    "cores": ["coin_test"],
+    "players": 1,
+    "coinKey": 53
+  },
+  {
+    "id": "gridlee",
+    "title": "Gridlee Coin Test",
+    "rom": "games/gridlee.zip",
+    "cores": ["mame2003_plus"],
+    "players": 2,
+    "coinButton": 2
+  },
+  {
+    "id": "neobombe",
+    "title": "Neo Bomberman",
+    "rom": "games/neobombe.zip",
+    "cores": ["fbneo"],
+    "players": 2,
+    "coinButton": 2
+  },
+  {
+    "id": "prince_of_persia",
+    "title": "Prince of Persia",
+    "rom": "games/ppersia/Ppersia/PRINCE.EXE",
+    "cores": ["dosbox_pure"],
+    "players": 1
+  }
+]

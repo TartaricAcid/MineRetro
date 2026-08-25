@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GSG",
+    "S S",
+    "GSG"
+  ],
+  "key": {
+    "G": {"item": "minecraft:tinted_glass"},
+    "S": {"item": "minecraft:slime_ball"}
+  },
+  "result": {
+    "item": "mineretro:curved_screen_component",
+    "count": 1
+  }
+}

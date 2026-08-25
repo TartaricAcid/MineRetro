@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IGI",
+    "IRI"
+  ],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "G": {"item": "minecraft:gold_ingot"},
+    "R": {"item": "minecraft:redstone"}
+  },
+  "result": {
+    "item": "mineretro:arcade_machine",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" G ", " C ", " S "],
+  "key": {
+    "G": {"item": "minecraft:gold_ingot"},
+    "C": {"item": "minecraft:compass"},
+    "S": {"item": "minecraft:stick"}
+  },
+  "result": {"item": "mineretro:machine_inspector"}
+}

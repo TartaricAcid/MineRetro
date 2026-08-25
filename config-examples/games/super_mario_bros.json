@@ -1,0 +1,7 @@
+{
+  "id": "super_mario_bros",
+  "title": "Super Mario Bros.",
+  "core": "nes",
+  "rom": "game/super_mario_bros.nes",
+  "players": 2
+}

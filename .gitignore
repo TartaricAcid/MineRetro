@@ -119,3 +119,10 @@ runs/
 !gradle-wrapper.jar
 
 test
+tempfiles/
+references/
+mod.zip
+config/mineretro/cores/
+config/mineretro/games/
+src/main/resources/defaults/cores/*.dll
+src/main/resources/defaults/games/*

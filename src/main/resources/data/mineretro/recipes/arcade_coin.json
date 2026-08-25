@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:gold_ingot" }
+  ],
+  "result": {
+    "item": "mineretro:arcade_coin",
+    "count": 8
+  }
+}

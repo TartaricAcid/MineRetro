@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RGR",
+    "GRG",
+    "RGR"
+  ],
+  "key": {
+    "G": {"item": "minecraft:glass_pane"},
+    "R": {"item": "minecraft:redstone"}
+  },
+  "result": {
+    "item": "mineretro:dot_matrix_screen_component",
+    "count": 2
+  }
+}
