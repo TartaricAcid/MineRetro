@@ -1,82 +1,48 @@
 #ifndef MINERETRO_MINERETRO_H
 #define MINERETRO_MINERETRO_H
 
+#ifndef NOMINMAX
+#define NOMINMAX
+#endif
+#include <windows.h>
+#include "libretro.h"
+
 namespace mineretro {
-    struct LibretroReference {
-        HMODULE hmodule;
-        bool initialized;
-        bool supports_no_game;
-        bool is_game_loaded;
-        retro_perf_counter *perf_counter_last;
-
-        void (*retro_init)();
-
-        void (*retro_deinit)();
-
-        unsigned (*retro_api_version)();
-
-        void (*retro_get_system_info)(retro_system_info *info);
-
-        void (*retro_get_system_av_info)(retro_system_av_info *info);
-
-        void (*retro_set_controller_port_device)(unsigned port, unsigned device);
-
-        void (*retro_reset)();
-
-        void (*retro_run)();
-
-        bool (*retro_load_game)(const retro_game_info *game);
-
-        void (*retro_unload_game)();
-    };
-
-    extern "C" {
-    void MineretroLoadCore(const char *core_file);
-
-    void MineretroUnloadCore();
-
-    bool MineretroLoadGame(const char *game_file);
-
-    void MineretroUnloadGame();
-
-    void MineretroLoop();
-
-    void mineretro_set_video(retro_video_refresh_t video);
-
-    void mineretro_set_audio(retro_audio_sample_t audio);
-
-    void mineretro_set_audio_batch(retro_audio_sample_batch_t audio);
-
-    void mineretro_set_input_poll(retro_input_poll_t input_poll);
-
-    void mineretro_set_input_state(retro_input_state_t input_state);
-
-    void mineretro_set_system_and_save_dir(char *system, char *save);
-
-    retro_system_info mineretro_get_system_info();
-
-    retro_system_av_info mineretro_get_system_av_info();
-
-    retro_game_geometry mineretro_get_geometry_info();
-
-    retro_pixel_format mineretro_get_pixel_format();
-
-    unsigned mineretro_get_rotation();
-    }
-
-    bool CoreEnvironment(unsigned cmd, const void *data);
-
-    void CoreVideoRefresh(const void *data, unsigned width, unsigned height, size_t pitch);
-
-    void CoreInputPoll();
-
-    int16_t CoreInputState(unsigned port, unsigned device, unsigned index, unsigned id);
-
-    size_t CoreAudioSampleBatch(const int16_t *data, size_t frames);
-
-    void CoreAudioSample(int16_t left, int16_t right);
-
-    void CoreLog(retro_log_level level, const char *fmt, ...);
+    struct MineretroInstance;
 }
 
-#endif // MINERETRO_MINERETRO_H
+#ifdef _WIN32
+#define MINERETRO_EXPORT __declspec(dllexport)
+#else
+#define MINERETRO_EXPORT
+#endif
+
+extern "C" {
+MINERETRO_EXPORT mineretro::MineretroInstance *mineretro_create();
+MINERETRO_EXPORT void mineretro_destroy(mineretro::MineretroInstance *instance);
+MINERETRO_EXPORT int mineretro_load_core(mineretro::MineretroInstance *instance, const char *core_file);
+MINERETRO_EXPORT void mineretro_unload_core(mineretro::MineretroInstance *instance);
+MINERETRO_EXPORT int mineretro_load_game(mineretro::MineretroInstance *instance, const char *game_file);
+MINERETRO_EXPORT void mineretro_unload_game(mineretro::MineretroInstance *instance);
+MINERETRO_EXPORT void mineretro_set_controller_device(mineretro::MineretroInstance *instance, unsigned port, unsigned device);
+MINERETRO_EXPORT void mineretro_run(mineretro::MineretroInstance *instance);
+MINERETRO_EXPORT int mineretro_should_shutdown(mineretro::MineretroInstance *instance);
+MINERETRO_EXPORT void mineretro_keyboard_event(mineretro::MineretroInstance *instance, unsigned keycode, int pressed);
+MINERETRO_EXPORT void mineretro_set_video(mineretro::MineretroInstance *instance, retro_video_refresh_t video);
+MINERETRO_EXPORT void mineretro_set_audio(mineretro::MineretroInstance *instance, retro_audio_sample_t audio);
+MINERETRO_EXPORT void mineretro_set_audio_batch(mineretro::MineretroInstance *instance, retro_audio_sample_batch_t audio);
+MINERETRO_EXPORT void mineretro_set_input_poll(mineretro::MineretroInstance *instance, retro_input_poll_t input_poll);
+MINERETRO_EXPORT void mineretro_set_input_state(mineretro::MineretroInstance *instance, retro_input_state_t input_state);
+MINERETRO_EXPORT void mineretro_set_system_and_save_dir(mineretro::MineretroInstance *instance, const char *system, const char *save);
+MINERETRO_EXPORT retro_system_info mineretro_get_system_info(mineretro::MineretroInstance *instance);
+MINERETRO_EXPORT retro_system_av_info mineretro_get_system_av_info(mineretro::MineretroInstance *instance);
+MINERETRO_EXPORT int mineretro_get_pixel_format(mineretro::MineretroInstance *instance);
+MINERETRO_EXPORT unsigned mineretro_get_rotation(mineretro::MineretroInstance *instance);
+MINERETRO_EXPORT int mineretro_get_core_option_count(mineretro::MineretroInstance *instance);
+MINERETRO_EXPORT const char *mineretro_get_core_option_key(mineretro::MineretroInstance *instance, int index);
+MINERETRO_EXPORT const char *mineretro_get_core_option_value(mineretro::MineretroInstance *instance, int index);
+MINERETRO_EXPORT int mineretro_set_core_option(mineretro::MineretroInstance *instance, const char *key, const char *value);
+MINERETRO_EXPORT int mineretro_save(mineretro::MineretroInstance *instance);
+}
+
+#endif
