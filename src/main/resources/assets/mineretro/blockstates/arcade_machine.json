@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "mineretro:block/arcade_machine"},
+    "facing=east": {"model": "mineretro:block/arcade_machine", "y": 90},
+    "facing=south": {"model": "mineretro:block/arcade_machine", "y": 180},
+    "facing=west": {"model": "mineretro:block/arcade_machine", "y": 270}
+  }
+}

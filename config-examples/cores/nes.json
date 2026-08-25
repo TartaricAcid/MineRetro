@@ -1,0 +1,8 @@
+{
+  "id": "nes",
+  "path": "core/fceumm_libretro.dll",
+  "supportsNoGame": false,
+  "options": {
+    "fceumm_region": "Auto"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "RGR",
+    "IRI"
+  ],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "R": {"item": "minecraft:redstone"},
+    "G": {"item": "minecraft:glass_pane"}
+  },
+  "result": {
+    "item": "mineretro:handheld_game_machine",
+    "count": 1
+  }
+}

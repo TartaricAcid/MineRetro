@@ -1,0 +1,56 @@
+{
+	"textures": {
+		"body": "minecraft:block/iron_block",
+		"trim": "minecraft:block/black_concrete",
+		"panel": "minecraft:block/gray_concrete"
+	},
+	"elements": [
+		{
+			"from": [1, 0, 6],
+			"to": [15, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 4]},
+			"faces": {
+				"north": {"uv": [1, 0, 15, 16], "texture": "#body"},
+				"east": {"uv": [0, 0, 10, 16], "texture": "#body"},
+				"south": {"uv": [1, 0, 15, 16], "texture": "#body"},
+				"west": {"uv": [6, 0, 16, 16], "texture": "#body"},
+				"up": {"uv": [1, 6, 15, 16], "texture": "#body"},
+				"down": {"uv": [1, 0, 15, 10], "texture": "#body"}
+			}
+		},
+		{
+			"from": [1, 0, 1],
+			"to": [15, 5, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 1]},
+			"faces": {
+				"north": {"uv": [1, 11, 15, 16], "texture": "#body"},
+				"east": {"uv": [8, 11, 15, 16], "texture": "#body"},
+				"south": {"uv": [1, 11, 15, 16], "texture": "#body"},
+				"west": {"uv": [1, 11, 8, 16], "texture": "#body"},
+				"up": {"uv": [1, 1, 15, 8], "texture": "#panel"},
+				"down": {"uv": [1, 8, 15, 15], "texture": "#body"}
+			}
+		},
+		{
+			"from": [2, 5, 4],
+			"to": [14, 15, 6],
+			"rotation": {"angle": 0, "axis": "x", "origin": [0, 0, 4]},
+			"faces": {
+				"north": {"uv": [2, 1, 14, 11], "texture": "#trim"},
+				"east": {"uv": [10, 1, 12, 11], "texture": "#trim"},
+				"south": {"uv": [2, 1, 14, 11], "texture": "#trim"},
+				"west": {"uv": [4, 1, 6, 11], "texture": "#trim"},
+				"up": {"uv": [2, 4, 14, 6], "texture": "#trim"},
+				"down": {"uv": [2, 10, 14, 12], "texture": "#trim"}
+			}
+		},
+		{
+			"from": [3, 6, 4],
+			"to": [13, 14, 4.5],
+			"rotation": {"angle": 0, "axis": "x", "origin": [0, 0, 4]},
+			"faces": {
+				"north": {"uv": [3, 2, 13, 10], "texture": "#trim"}
+			}
+		}
+	]
+}

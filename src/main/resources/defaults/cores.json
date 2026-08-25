@@ -1,0 +1,60 @@
+[
+  {
+    "id": "fceumm",
+    "path": "cores/fceumm_libretro.dll",
+    "supportsNoGame": false,
+    "options": {
+      "fceumm_region": "Auto"
+    }
+  },
+  {
+    "id": "prboom",
+    "path": "cores/prboom_libretro.dll",
+    "supportsNoGame": false,
+    "options": {
+      "prboom-mouse_on": "enabled"
+    }
+  },
+  {
+    "id": "mgba",
+    "path": "cores/mgba_libretro.dll",
+    "supportsNoGame": false,
+    "options": {}
+  },
+  {
+    "id": "coin_test",
+    "path": "cores/coin_test_libretro.dll",
+    "supportsNoGame": false,
+    "options": {}
+  },
+  {
+    "id": "mame2003_plus",
+    "path": "cores/mame2003_plus_libretro.dll",
+    "supportsNoGame": false,
+    "options": {}
+  },
+  {
+    "id": "fbneo",
+    "path": "cores/fbneo_libretro.dll",
+    "supportsNoGame": false,
+    "options": {}
+  },
+  {
+    "id": "dosbox_core",
+    "path": "cores/dosbox_core_libretro.dll",
+    "supportsNoGame": false,
+    "options": {}
+  },
+  {
+    "id": "dosbox_pure",
+    "path": "cores/dosbox_pure_libretro.dll",
+    "supportsNoGame": false,
+    "options": {}
+  },
+  {
+    "id": "dosbox_svn",
+    "path": "cores/dosbox_svn_libretro.dll",
+    "supportsNoGame": false,
+    "options": {}
+  }
+]

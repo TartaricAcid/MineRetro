@@ -1,8 +1,8 @@
 plugins {
     id 'eclipse'
     id 'idea'
-    id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
-    id 'org.parchmentmc.librarian.forgegradle' version '1.+'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+    id 'org.parchmentmc.librarian.forgegradle' version '1.2.0.7-dev-20230909.081143-1'
 }
 
 group = mod_group_id
@@ -22,7 +22,6 @@ minecraft {
 
     runs {
         client {
-            jvmArgs "-XX:+AllowEnhancedClassRedefinition"
             workingDirectory project.file('run/client_a')
             property 'forge.logging.markers', 'REGISTRIES'
             property 'forge.logging.console.level', 'debug'
@@ -48,7 +47,6 @@ minecraft {
         }
 
         server {
-            jvmArgs "-XX:+AllowEnhancedClassRedefinition"
             workingDirectory project.file('run/server')
             property 'forge.logging.markers', 'REGISTRIES'
             property 'forge.logging.console.level', 'debug'
@@ -121,7 +119,7 @@ tasks.withType(JavaCompile).configureEach {
 
 idea {
     module {
-        downloadSources = true
-        downloadJavadoc = true
+        downloadSources = false
+        downloadJavadoc = false
     }
 }

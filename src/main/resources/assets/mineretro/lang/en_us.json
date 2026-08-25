@@ -1,5 +1,9 @@
 {
   "key.category.mineretro": "MineRetro",
+  "key.category.mineretro.controller": "MineRetro Controller",
+  "key.mineretro.controller.b": "B", "key.mineretro.controller.y": "Y", "key.mineretro.controller.select": "Select", "key.mineretro.controller.start": "Start",
+  "key.mineretro.controller.up": "D-pad Up", "key.mineretro.controller.down": "D-pad Down", "key.mineretro.controller.left": "D-pad Left", "key.mineretro.controller.right": "D-pad Right",
+  "key.mineretro.controller.a": "A", "key.mineretro.controller.x": "X", "key.mineretro.controller.l": "L", "key.mineretro.controller.r": "R",
   "key.mineretro.game.desc": "Open Game",
   "screen.mineretro.file_screen.core": "Core File: %s (Version: %s)",
   "screen.mineretro.file_screen.game": "Game File: %s",
@@ -14,5 +18,49 @@
   "screen.mineretro.game_screen.warning": "Warning",
   "screen.mineretro.game_screen.warning.message": "You are closing the game!",
   "screen.mineretro.game_screen.quit": "Quit",
-  "screen.mineretro.game_screen.cancel": "Cancel"
+  "screen.mineretro.game_screen.cancel": "Cancel",
+  "itemGroup.mineretro.main": "MineRetro",
+  "block.mineretro.arcade_machine": "Arcade Machine",
+  "item.mineretro.arcade_machine": "Arcade Machine",
+  "item.mineretro.handheld_game_machine": "Handheld Game Machine",
+  "item.mineretro.core_processor": "Core Processor",
+  "item.mineretro.machine_inspector": "Machine Inspector",
+  "item.mineretro.arcade_remote": "Arcade Remote",
+  "item.mineretro.speed_controller": "Simulation Speed Controller",
+  "item.mineretro.arcade_coin": "Arcade Coin",
+  "item.mineretro.coin_box": "Coin Box",
+  "item.mineretro.coin_box.balance": "Stored coins: %s",
+  "item.mineretro.speed_controller.speed": "Simulation speed: %s",
+  "hud.mineretro.remote_controller_active": "CONTROLLING ARCADE MACHINE - Esc to exit",
+  "screen.mineretro.arcade_machine_storage": "Arcade Machine Storage",
+  "screen.mineretro.storage.processor": "Processor",
+  "screen.mineretro.storage.cartridge": "Cartridge",
+  "screen.mineretro.storage.screen": "Screen Components",
+  "item.mineretro.core_processor.core": "Core: %s",
+  "item.mineretro.game_cartridge": "Game Cartridge",
+  "item.mineretro.scanline_screen_component": "Scanline Screen Component",
+  "item.mineretro.curved_screen_component": "Curved Screen Component",
+  "item.mineretro.dot_matrix_screen_component": "Dot Matrix Screen Component",
+  "item.mineretro.shader_screen_component": "Shader Screen Component",
+  "item.mineretro.game_cartridge.game": "Game: %s",
+  "item.mineretro.handheld.scanlines": "Scanlines: %s layer(s)",
+  "item.mineretro.handheld.curved_corners": "Curved screen: %s layer(s)",
+  "item.mineretro.handheld.dot_matrix": "Dot matrix: %s layer(s)",
+  "message.mineretro.unknown_game": "Unknown game: %s",
+  "message.mineretro.cartridge_inserted": "Cartridge inserted",
+  "message.mineretro.screen_component_installed": "Screen component installed",
+  "message.mineretro.screen_component_removed": "Screen component removed",
+  "message.mineretro.screen_component_limit": "This screen component has reached its installation limit",
+  "message.mineretro.core_missing": "The configured emulator core is unavailable",
+  "message.mineretro.game_missing": "The configured ROM is unavailable",
+  "message.mineretro.emulator_failed": "The emulator could not start",
+  "message.mineretro.handheld_missing_cartridge": "The handheld has no installed game cartridge",
+  "message.mineretro.handheld_already_running": "The handheld game is already running"
+  ,"message.mineretro.coin_box.balance": "Coin box contains %s coin(s)"
+  ,"message.mineretro.coin_box.emptied": "All coins removed from the coin box"
+  ,"message.mineretro.coin_box.installed": "Coin box installed"
+  ,"message.mineretro.coin_box.unavailable": "Install an available coin box first"
+  ,"message.mineretro.coin.unsupported": "The inserted game does not accept coins"
+  ,"message.mineretro.coin.inserted": "Coin inserted"
+  ,"message.mineretro.speed_controller.adjusted": "Simulation speed: %s"
 }
